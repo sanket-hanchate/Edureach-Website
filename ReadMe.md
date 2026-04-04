@@ -26,18 +26,18 @@ Database:
 ## Setup Instructions
 
 ### 1. Clone Repository
-git clone https://github.com/sanket-hanchate/Edureach-Website.git
-cd Edureach-Website
+- git clone https://github.com/sanket-hanchate/Edureach-Website.git
+- cd Edureach-Website
 
 ## Frontend
-cd client/vite-project
-npm install
-npm run dev
+- cd client/vite-project
+- npm install
+- npm run dev
 
 ## Backend
-cd server
-npm install
-npm run dev
+- cd server
+- npm install
+- npm run dev
 
 ## Open in Browser
 
